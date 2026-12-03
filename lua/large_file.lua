@@ -66,7 +66,6 @@ function M.apply(buf)
 		vim.opt_local.cursorcolumn = false
 		vim.opt_local.foldmethod = "manual"
 		vim.opt_local.foldexpr = "0"
-		vim.opt_local.list = false
 		vim.opt_local.wrap = false
 		vim.opt_local.spell = false
 		vim.opt_local.conceallevel = 0
