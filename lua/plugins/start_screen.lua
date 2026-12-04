@@ -49,7 +49,7 @@ return {
 			vim.cmd([[
 			autocmd User AlphaReady set showtabline=0 | autocmd BufUnload <buffer> set showtabline=2
 			autocmd User AlphaReady set laststatus=0 | autocmd BufUnload <buffer> set laststatus=3
-			autocmd User AlphaReady :NeoTreeClose
+			autocmd User AlphaReady if get(g:, 'loaded_neo_tree', 0) | execute 'Neotree close' | endif
 			autocmd User AlphaReady :AerialCloseAll
 			]])
 		end,
